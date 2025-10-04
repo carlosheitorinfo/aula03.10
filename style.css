@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: max-content;
+}
+
+html, body {
+    min-height: 100vh;
+    background: #ccc;
+}
+
+.color-btn {
+    color: #fff;
+}
